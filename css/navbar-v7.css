@@ -1,0 +1,63 @@
+/* Shared V7 header only */
+body .nav .nav-inner{max-width:1320px;margin:auto;padding:0 40px;min-height:60px;gap:24px;display:flex;align-items:center;justify-content:space-between;position:relative}
+body .nav{background:#fdfaf5f0;border-bottom:1px solid #ddd7cd}
+body .nav .brand{font-size:21px;color:#211b16}
+body .nav .nav-links{gap:24px}
+body .nav .cart-toggle{display:inline-flex;align-items:center;gap:5px;padding:8px 0;border:0;color:#211b16;line-height:1}
+body .nav .cart-toggle span{margin:0;min-width:20px;height:20px;padding:0 5px;display:grid;place-items:center;background:#967342;color:white;font-size:11px;border-radius:50%}
+body .nav .menu-switch{display:none}
+body .announcement{padding:7px 12px;font-size:10px;letter-spacing:.16em}
+@media(max-width:1000px){body .nav .nav-inner{padding:0 25px}}
+@media(max-width:850px){body .nav .menu-switch{display:block;order:-1;background:none;border:0;font-size:23px;cursor:pointer;padding:8px;color:#211b16}body .nav .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fdfaf5;padding:20px;flex-direction:column;gap:18px;border-bottom:1px solid #ddd7cd}body .nav .nav-links.is-open{display:flex}body .nav .brand{font-size:16px}body .nav .nav-inner{padding:0 18px;gap:8px}}
+
+/* V8 - Navbar alignment */
+
+body .nav .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    gap: 32px;
+}
+
+body .nav .brand {
+    margin-right: auto;
+    flex-shrink: 0;
+}
+
+body .nav .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-left: auto;
+    gap: 30px;
+}
+
+body .nav .cart-toggle {
+    flex-shrink: 0;
+    margin-left: 0;
+}
+
+@media (max-width: 850px) {
+    body .nav .nav-inner {
+        gap: 16px;
+    }
+
+    body .nav .menu-switch {
+        order: 0;
+        margin-left: auto;
+    }
+
+    body .nav .nav-links {
+        display: none;
+        margin-left: 0;
+    }
+
+    body .nav .nav-links.is-open {
+        display: flex;
+        align-items: center;
+    }
+}
+

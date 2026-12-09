@@ -8,99 +8,81 @@
       content="Discover the Mist and Memories fragrance collection. Browse perfumes and order directly on WhatsApp."
     />
     <title>Mist And Memories | A Fragrance to Remember</title>
-    <link rel="shortcut icon" href="/assets/logo/spray.png" type="image/x-icon">
+    <link
+      rel="shortcut icon"
+      href="/assets/logo/spray.png"
+      type="image/x-icon"
+    />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/luxury-v4.css" />
+    <link rel="stylesheet" href="css/luxury-v5.css" />
     <script defer src="js/products.js"></script>
     <script defer src="js/cart.js"></script>
     <script defer src="js/main.js"></script>
+    <link rel="stylesheet" href="css/navbar-v7.css" />
   </head>
-  <body>
+  <body class="luxury-v4 luxury-v5">
     <div class="announcement">
-      Mist And Memories · Discover your signature scent
+      <a href="#shop"
+        >THE SIGNATURE COLLECTION &nbsp; / &nbsp; 20% OFF ALL FRAGRANCES &nbsp;
+        →</a
+      >
     </div>
     <nav class="nav">
       <div class="container nav-inner">
         <a class="brand" href="index.html"
-          >MIST And MEMORIES<span>THE FRAGRANCE EDIT</span></a
+          >MIST &amp; MEMORIES<span>THE FRAGRANCE EDIT</span></a
         >
-        <div class="nav-links">
-          <a href="#shop">Shop</a><a href="#about">Our story</a
-          ><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+        <button
+          class="menu-switch"
+          type="button"
+          aria-expanded="false"
+          aria-controls="home-nav"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+        <div class="nav-links" id="home-nav">
+          <a href="#shop">Shop</a><a href="#families">Fragrances</a
+          ><a href="#about">Our story</a>
+          <a href="#contact">Contact</a>
         </div>
         <a class="cart-toggle" href="cart.html" aria-label="View shopping cart"
-          >Shopping bag <span data-cart-count>0</span></a
+          ><svg
+            aria-hidden="true"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M2 3h3l3 12h11l3-9H6" />
+            <circle cx="9" cy="20" r="1.5" />
+            <circle cx="18" cy="20" r="1.5" /></svg
+          ><span data-cart-count>0</span></a
         >
       </div>
     </nav>
     <header class="hero">
       <div class="container hero-inner">
         <div>
-          <p class="eyebrow">THE ART OF LEAVING AN IMPRESSION</p>
-          <h1>Every scent<br />holds a <em>memory.</em></h1>
+          <p class="eyebrow">SIGNATURE COLLECTION</p>
+          <h1>Mist &amp;<br />Memories</h1>
           <p class="intro">
-            Discover fragrances for every mood, moment and memory. Find the
-            scent that feels like you.
+            Every scent tells a story. Discover eleven distinctive fragrances
+            inspired by unforgettable moments.
           </p>
           <div class="hero-actions">
             <a class="btn btn-dark" href="#shop">Explore collection</a
             ><a class="btn btn-outline" href="#about">Our story</a>
           </div>
         </div>
-        <div class="hero-photo">
-          <img
-            src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=85"
-            alt="Luxury perfume sample photograph"
-          />
-        </div>
       </div>
     </header>
     <main>
-      <section class="container section" id="shop">
-        <div class="section-title">
-          <p class="eyebrow">EXPLORE THE COLLECTION</p>
-          <h2>Find your signature scent</h2>
-          <p>Discover eleven signature fragrances. Enjoy 20% off every perfume.</p>
-        </div>
-        <div class="catalog-tools">
-          <div
-            class="filters"
-            id="filters"
-            aria-label="Filter fragrances"
-          ></div>
-          <input
-            class="search"
-            id="catalogSearch"
-            type="search"
-            placeholder="Search fragrances or notes..."
-            aria-label="Search fragrances"
-          />
-        </div>
-        <p class="count" id="resultCount"></p>
-        <div class="grid" id="productGrid"></div>
-      </section>
-      <section class="story" id="about">
-        <div class="container story-inner">
-          <div>
-            <p class="eyebrow">THE MIST And MEMORIES STORY</p>
-            <h2>A fragrance for moments worth keeping.</h2>
-            <p>
-              Some moments stay with us. A familiar place, a favorite person, a
-              feeling we never want to forget. Mist And Memories is built around
-              the idea that fragrance can bring those moments back.
-            </p>
-            <p>
-              Explore our collection and discover a scent that speaks to
-              you.
-            </p>
-            <a class="btn btn-outline" href="#shop">Discover fragrances</a>
-          </div>
-          <img
-            loading="lazy"
-            src="https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=1000&q=85"
-            alt="Perfume sample editorial photography"
-          />
-        </div>
-      </section>
       <section class="values">
         <div class="container values-grid">
           <div>
@@ -121,7 +103,173 @@
           <div>
             <span class="value-icon">↗</span>
             <h3>Simple ordering</h3>
-            <p>Build your bag and send your order securely through WhatsApp.</p>
+            <p>Build your bag and send your order through WhatsApp.</p>
+          </div>
+        </div>
+      </section>
+      <section class="container section" id="families">
+        <div class="section-title">
+          <p class="eyebrow">THE SCENT EDIT</p>
+          <h2>Explore by fragrance</h2>
+          <p>Find the notes that speak to you.</p>
+        </div>
+        <div class="family-grid">
+          <button type="button" class="family-tile" data-note="Woody">
+            <img
+              loading="lazy"
+              src="assets/campaign/woody.webp"
+              alt=""
+            /><strong>Woody</strong></button
+          ><button type="button" class="family-tile" data-note="Amber">
+            <img
+              loading="lazy"
+              src="assets/campaign/amber.webp"
+              alt=""
+            /><strong>Amber</strong></button
+          ><button type="button" class="family-tile" data-note="Floral">
+            <img
+              loading="lazy"
+              src="assets/campaign/floral.webp"
+              alt=""
+            /><strong>Floral</strong></button
+          ><button type="button" class="family-tile" data-note="Fruity">
+            <img
+              loading="lazy"
+              src="assets/campaign/fruity.webp"
+              alt=""
+            /><strong>Fruity</strong></button
+          ><button type="button" class="family-tile" data-note="Aquatic">
+            <img
+              loading="lazy"
+              src="assets/campaign/aquatic.webp"
+              alt=""
+            /><strong>Aquatic</strong></button
+          ><button type="button" class="family-tile" data-note="Spicy">
+            <img
+              loading="lazy"
+              src="assets/campaign/spicy.webp"
+              alt=""
+            /><strong>Spicy</strong>
+          </button>
+        </div>
+      </section>
+      <section class="container section" id="shop">
+        <div class="section-title">
+          <p class="eyebrow">EXPLORE THE COLLECTION</p>
+          <h2>11 Exceptional Fragrances</h2>
+          <p>
+            Discover eleven signature fragrances. Enjoy 20% off every perfume.
+          </p>
+        </div>
+        <div class="catalog-tools">
+          <div
+            class="filters"
+            id="filters"
+            aria-label="Filter fragrances"
+          ></div>
+          <input
+            class="search"
+            id="catalogSearch"
+            type="search"
+            placeholder="Search fragrances or notes..."
+            aria-label="Search fragrances"
+          />
+        </div>
+        <p class="count" id="resultCount"></p>
+        <div class="grid" id="productGrid"></div>
+      </section>
+      <section class="offer-edit">
+        <div class="container editorial-split">
+          <div>
+            <p class="eyebrow">THE COLLECTION OFFER</p>
+            <h2>Flat 20% OFF</h2>
+            <p>
+              <del>Rs. 3,600</del> <strong>Rs. 2,880</strong> per 50ml
+              fragrance.
+            </p>
+            <a class="btn btn-outline" href="#shop">Explore the offer</a>
+          </div>
+        </div>
+      </section>
+      <section class="story" id="about">
+        <div class="container story-inner">
+          <div>
+            <p class="eyebrow">THE MIST &amp; MEMORIES STORY</p>
+            <h2>A fragrance for moments worth keeping.</h2>
+            <p>
+              Some moments stay with us. A familiar place, a favorite person, a
+              feeling we never want to forget. Mist And Memories is built around
+              the idea that fragrance can bring those moments back.
+            </p>
+            <p>
+              Explore our collection and discover a scent that speaks to you.
+            </p>
+            <a class="btn btn-outline" href="#shop">Discover fragrances</a>
+          </div>
+          <img
+            loading="lazy"
+            src="assets/campaign/story.webp"
+            alt="Illustrative mountain valley landscape"
+          />
+        </div>
+      </section>
+      <section class="container section" id="art">
+        <div class="editorial-split">
+          <div class="note-strip">
+            <img src="assets/campaign/fruity.webp" alt="Fruit" /><img
+              src="assets/campaign/floral.webp"
+              alt="Flowers"
+            /><img src="assets/campaign/woody.webp" alt="Wood" />
+          </div>
+          <div>
+            <p class="eyebrow">A GUIDE TO SCENT</p>
+            <h2>The art of fragrance</h2>
+            <p>
+              Fresh and aquatic accords feel crisp. Woody and amber accords
+              bring warmth and depth. Floral and fruity notes add a softer,
+              brighter character.
+            </p>
+            <a class="btn btn-outline" href="#families"
+              >Find your fragrance family</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="occasion-edit" id="occasions">
+        <div class="container">
+          <div class="section-title">
+            <p class="eyebrow">MAKE EVERY MOMENT YOURS</p>
+            <h2>Wear the moment.</h2>
+          </div>
+          <div class="occasion-gallery">
+            <button data-note="Fresh">
+              <img
+                loading="lazy"
+                src="assets/campaign/daily.webp"
+                alt="Fresh fragrance"
+              /><span
+                >01 / DAYTIME<strong>Everyday freshness</strong>Explore scents
+                →</span
+              ></button
+            ><button data-note="Amber">
+              <img
+                loading="lazy"
+                src="assets/campaign/evening.webp"
+                alt="Warm fragrance"
+              /><span
+                >02 / AFTER DARK<strong>Evening elegance</strong>Explore scents
+                →</span
+              ></button
+            ><button data-note="Floral">
+              <img
+                loading="lazy"
+                src="assets/campaign/gift.webp"
+                alt="Floral fragrance"
+              /><span
+                >03 / A GESTURE<strong>Thoughtful gifting</strong>Explore scents
+                →</span
+              >
+            </button>
           </div>
         </div>
       </section>
@@ -174,14 +322,11 @@
             </p>
           </details>
           <details>
-            <summary>
-              Where can I find ingredient information?
-            </summary>
+            <summary>Where can I find ingredient information?</summary>
             <p>
-              This preview currently displays sample products, sample prices and
-              illustrative fragrance notes. Final product photography,
-              ingredient lists and policies will be updated before the store
-              goes live.
+              Fragrance profiles are listed on each product page. For full
+              ingredient information or allergy concerns, contact our team
+              before ordering.
             </p>
           </details>
         </div>
@@ -272,10 +417,13 @@
     </main>
     <footer class="footer premium-footer">
       <div class="container">
+        <div class="footer-editorial">
+          Every scent holds a memory.<a href="#shop">Discover yours ↗</a>
+        </div>
         <div class="footer-top">
           <div class="footer-brand">
             <a class="brand" href="index.html"
-              >MIST And MEMORIES<span>THE FRAGRANCE EDIT</span></a
+              >MIST &amp; MEMORIES<span>THE FRAGRANCE EDIT</span></a
             >
             <p>
               Every scent holds a memory. Discover a fragrance that feels
@@ -301,7 +449,7 @@
             <a href="index.html#contact">Contact us</a
             ><a href="index.html#faq">Ordering & delivery</a
             ><a href="index.html#faq">Payments & order changes</a>
-            <p>Policies and delivery terms will be confirmed before launch.</p>
+            <p>Delivery terms are confirmed when you order.</p>
           </div>
           <div class="footer-column">
             <h3>Stay in touch</h3>
@@ -312,7 +460,7 @@
               rel="noopener noreferrer"
               >+92 300 6480048</a
             >
-            <p>Follow our official social channels when available.</p>
+            <p>Speak with us for fragrance guidance.</p>
           </div>
         </div>
         <div class="footer-bottom">
