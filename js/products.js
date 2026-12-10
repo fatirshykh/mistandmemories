@@ -174,9 +174,10 @@ const products=[
       "50ml": 2880
     },
     "originalPrice": 3600,
-    "notes": "",
-    "description": "Siachen 50ml perfume, presented in a red glass bottle with a champagne gold cap. Made For Legends.",
+    "notes": "Saffron, Jasmine, Ambergris, Amberwood, Cedar, Fir Resin, Sweet Gourmand Facets",
+    "description": "Siachen 50ml perfume opens with saffron and jasmine, followed by ambergris and amberwood, with cedar, fir resin and sweet gourmand facets at the base.",
     "images": [
+      "assets/products/siachen/siachen-notes.webp",
       "assets/products/siachen/siachen-studio.webp",
       "assets/products/siachen/siachen-mountain.webp",
       "assets/products/siachen/siachen-exploded.webp",
