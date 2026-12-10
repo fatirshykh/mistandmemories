@@ -38,6 +38,7 @@ body .nav .nav-links{margin-left:auto;gap:clamp(12px,2vw,30px)}
 .north-product .thumb img{mix-blend-mode:normal!important;object-fit:cover}
 .north-product .thumb.is-original img{mix-blend-mode:multiply!important}
 .north-product .thumb.current{border-color:#7c5e37;outline:2px solid #7c5e37;outline-offset:1px}
+.siachen-product .main-photo.is-original img,.siachen-product .thumb.is-original img{mix-blend-mode:normal!important}
 .gallery-lightbox{position:fixed;inset:0;z-index:100;width:100vw;height:100vh;max-width:none;max-height:none;margin:0;border:0;background:#111d1b;display:grid;grid-template-columns:52px minmax(0,1fr) 52px;align-items:center;gap:10px;padding:64px 16px 32px;color:#fff}
 .gallery-lightbox:not([open]){display:none}
 .gallery-lightbox::backdrop{background:#111d1be8}

@@ -165,6 +165,23 @@ const products=[
     "images": [
       "assets/products/collection-2026/12.jpg"
     ]
+  },
+  {
+    "id": 112,
+    "name": "Siachen",
+    "category": "Signature",
+    "prices": {
+      "50ml": 2880
+    },
+    "originalPrice": 3600,
+    "notes": "",
+    "description": "Siachen 50ml perfume, presented in a red glass bottle with a champagne gold cap. Made For Legends.",
+    "images": [
+      "assets/products/siachen/siachen-studio.webp",
+      "assets/products/siachen/siachen-mountain.webp",
+      "assets/products/siachen/siachen-exploded.webp",
+      "assets/products/siachen/siachen-front.webp"
+    ]
   }
 ];
 const BRAND={name:'Mist & Memories',whatsapp:'923006480048'};

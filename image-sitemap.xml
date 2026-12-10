@@ -86,6 +86,9 @@
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/12.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/siachen/siachen-studio.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.mistandmemories.com/broad-peak.html</loc>
@@ -190,6 +193,21 @@
     <loc>https://www.mistandmemories.com/deosai-night.html</loc>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/12.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mistandmemories.com/siachen.html</loc>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/siachen/siachen-studio.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/siachen/siachen-mountain.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/siachen/siachen-exploded.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/siachen/siachen-front.webp</image:loc>
     </image:image>
   </url>
 </urlset>
