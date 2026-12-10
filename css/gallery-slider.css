@@ -65,9 +65,9 @@ body .nav .nav-links{margin-left:auto;gap:clamp(12px,2vw,30px)}
 /* Compact image brand and portrait campaigns */
 body .nav .nav-inner{min-height:68px;padding-block:5px;align-items:center}
 body .nav .brand.brand-image{display:flex;align-items:center;justify-content:center;width:116px;height:58px;flex:0 0 116px;margin:0}
-body .nav .brand-image .brand-logo{display:block;width:116px;height:58px;background:transparent url('../assets/logo/mist-memories-transparent.png') center/contain no-repeat}
+body .nav .brand-image .brand-logo{display:block;width:116px;height:58px;object-fit:contain;background:none}
 .footer .brand.brand-image{display:flex;align-items:center;justify-content:flex-start;width:128px;height:68px}
-.footer .brand-image .brand-logo{display:block;width:128px;height:68px;background:transparent url('../assets/logo/mist-memories-transparent.png') center/contain no-repeat;filter:invert(1)}
+.footer .brand-image .brand-logo{display:block;width:128px;height:68px;object-fit:contain;background:none;filter:invert(1)}
 .luxury-v5 .story-inner{grid-template-columns:minmax(0,1fr) minmax(280px,480px)}
 .luxury-v5 .story-inner img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
 .luxury-v5 #art .note-strip img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
