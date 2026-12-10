@@ -73,6 +73,13 @@ body .nav .brand-image .brand-logo{display:block;width:116px;height:58px;object-
 .footer .brand-image .brand-logo{display:block;width:128px;height:68px;object-fit:contain;background:none;filter:invert(1)}
 .luxury-v5 .story-inner{grid-template-columns:minmax(0,1fr) minmax(280px,480px)}
 .luxury-v5 .story-inner img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+.brand-vision{background:#c8aa98;color:#1d1816;text-align:center}
+.brand-vision .vision-art{display:block;width:100%;height:clamp(105px,14vw,210px);object-fit:cover;object-position:center top}
+.brand-vision .vision-copy{max-width:850px;padding:clamp(42px,5vw,75px) 24px clamp(58px,7vw,100px)}
+.brand-vision .eyebrow{color:#493729;letter-spacing:.2em}
+.brand-vision h2{font:400 clamp(45px,6vw,82px)/1.05 'Playfair Display',Georgia,serif;margin:12px 0 30px}
+.brand-vision .vision-copy>p:not(.eyebrow){font:400 clamp(19px,2.35vw,31px)/1.55 'DM Sans',sans-serif;margin:0 auto;max-width:780px}
+.brand-vision .vision-copy .vision-line{font-weight:600!important;margin-top:22px!important}
 .luxury-v5 #art .note-strip img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
 .luxury-v5 .occasion-gallery img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
 @media(max-width:850px){

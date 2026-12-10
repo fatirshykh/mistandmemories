@@ -89,6 +89,9 @@
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/siachen/siachen-notes.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/editorial/vision.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.mistandmemories.com/broad-peak.html</loc>
