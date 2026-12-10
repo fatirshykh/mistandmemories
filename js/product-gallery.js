@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Start with the supplied full-bleed artwork where it exists, then show the product photos.
   const orderedImages = [...product.images].sort((a, b) => Number(b.includes('/slider/')) - Number(a.includes('/slider/')));
-  const views = orderedImages.map((src, index) => ({ src, label: `${product.name} perfume image ${index + 1}`, detail: false, original: src.includes('/products/') }));
+  const views = orderedImages.map((src, index) => ({ src, label: `${product.name} perfume image ${index + 1}`, detail: false, original: src.includes('/products/') && !/\/[0-9]+\.4\./.test(src) }));
   if (views.length === 1) views.push({ src: views[0].src, label: `${product.name} bottle close-up`, detail: true });
   let active = 0;
   let startX;
