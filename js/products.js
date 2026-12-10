@@ -11,7 +11,8 @@ const products=[
     "description": "A vibrant blend of fruity freshness, refined woods and soft musk, creating a balanced and sophisticated fragrance.",
     "images": [
       "assets/products/collection-2026/9.jpg",
-      "assets/products/collection-2026/19.jpg"
+      "assets/products/collection-2026/19.jpg",
+      "assets/campaign/slider/broad-peak-mobile.jpg"
     ]
   },
   {
@@ -26,7 +27,8 @@ const products=[
     "description": "Rich woody character meets expressive fruity accords and smooth leather for a bold, distinctive scent.",
     "images": [
       "assets/products/collection-2026/3.jpg",
-      "assets/products/collection-2026/14.jpg"
+      "assets/products/collection-2026/14.jpg",
+      "assets/campaign/slider/indus-oud-mobile.jpg"
     ]
   },
   {
@@ -56,7 +58,8 @@ const products=[
     "description": "A luxurious composition of rich peach, fruity sweetness, creamy vanilla, warm amber and captivating spices.",
     "images": [
       "assets/products/collection-2026/2.jpg",
-      "assets/products/collection-2026/20.jpg"
+      "assets/products/collection-2026/20.jpg",
+      "assets/campaign/slider/hunza-mobile.jpg"
     ]
   },
   {
@@ -85,7 +88,8 @@ const products=[
     "description": "A deep and expressive fragrance combining warm amber, aromatic spices, smooth vanilla, rich leather and tobacco accords.",
     "images": [
       "assets/products/collection-2026/4.jpg",
-      "assets/products/collection-2026/21.jpg"
+      "assets/products/collection-2026/21.jpg",
+      "assets/campaign/slider/haramosh-mobile.jpg"
     ]
   },
   {
