@@ -12,7 +12,8 @@ const products=[
     "images": [
       "assets/products/collection-2026/9.jpg",
       "assets/products/collection-2026/19.jpg",
-      "assets/campaign/slider/broad-peak-mobile.jpg"
+      "assets/campaign/slider/broad-peak-mobile.jpg",
+      "assets/products/notes/broad-peak-notes.webp"
     ]
   },
   {
@@ -28,7 +29,8 @@ const products=[
     "images": [
       "assets/products/collection-2026/3.jpg",
       "assets/products/collection-2026/14.jpg",
-      "assets/campaign/slider/indus-oud-mobile.jpg"
+      "assets/campaign/slider/indus-oud-mobile.jpg",
+      "assets/products/notes/indus-oud-notes.webp"
     ]
   },
   {
@@ -43,7 +45,8 @@ const products=[
     "description": "A radiant combination of warm amber and elegant woody accords, offering timeless sophistication.",
     "images": [
       "assets/products/collection-2026/1.jpg",
-      "assets/products/collection-2026/22.jpg"
+      "assets/products/collection-2026/22.jpg",
+      "assets/products/notes/golden-peak-notes.webp"
     ]
   },
   {
@@ -59,7 +62,8 @@ const products=[
     "images": [
       "assets/products/collection-2026/2.jpg",
       "assets/products/collection-2026/20.jpg",
-      "assets/campaign/slider/hunza-mobile.jpg"
+      "assets/campaign/slider/hunza-mobile.jpg",
+      "assets/products/notes/hunza-notes.webp"
     ]
   },
   {
@@ -73,7 +77,8 @@ const products=[
     "notes": "Floral, Fruity",
     "description": "A graceful harmony of delicate floral accords and refreshing fruity sweetness, inspired by natural beauty.",
     "images": [
-      "assets/products/collection-2026/18.jpg"
+      "assets/products/collection-2026/18.jpg",
+      "assets/products/notes/fairy-meadows-notes.webp"
     ]
   },
   {
@@ -89,7 +94,8 @@ const products=[
     "images": [
       "assets/products/collection-2026/4.jpg",
       "assets/products/collection-2026/21.jpg",
-      "assets/campaign/slider/haramosh-mobile.jpg"
+      "assets/campaign/slider/haramosh-mobile.jpg",
+      "assets/products/notes/haramosh-notes.webp"
     ]
   },
   {
@@ -104,7 +110,8 @@ const products=[
     "description": "An adventurous composition of refreshing marine accords, sea salt character and refined woody depth.",
     "images": [
       "assets/products/collection-2026/7.jpg",
-      "assets/products/collection-2026/13.jpg"
+      "assets/products/collection-2026/13.jpg",
+      "assets/products/notes/k2-notes.webp"
     ]
   },
   {
@@ -119,7 +126,8 @@ const products=[
     "description": "A crisp and invigorating fragrance combining bright citrus, refreshing aquatic accords and elegant woods.",
     "images": [
       "assets/products/collection-2026/8.jpg",
-      "assets/products/collection-2026/17.jpg"
+      "assets/products/collection-2026/17.jpg",
+      "assets/products/notes/glacier-wave-notes.webp"
     ]
   },
   {
@@ -134,7 +142,8 @@ const products=[
     "description": "An energetic fragrance with vibrant citrus and clean aquatic freshness, suited to an active lifestyle.",
     "images": [
       "assets/products/collection-2026/5.jpg",
-      "assets/products/collection-2026/16.jpg"
+      "assets/products/collection-2026/16.jpg",
+      "assets/products/notes/shandur-sports-notes.webp"
     ]
   },
   {
@@ -149,7 +158,8 @@ const products=[
     "description": "A powerful combination of rich oud, warm amber, sophisticated woods and expressive spices.",
     "images": [
       "assets/products/collection-2026/6.jpg",
-      "assets/products/collection-2026/11.jpg"
+      "assets/products/collection-2026/11.jpg",
+      "assets/products/notes/karakoram-notes.webp"
     ]
   },
   {
@@ -163,7 +173,8 @@ const products=[
     "notes": "Amber, Sweet, Fruity",
     "description": "An inviting fragrance blending golden amber with fruity sweetness for a warm and elegant character.",
     "images": [
-      "assets/products/collection-2026/12.jpg"
+      "assets/products/collection-2026/12.jpg",
+      "assets/products/notes/deosai-night-notes.webp"
     ]
   },
   {

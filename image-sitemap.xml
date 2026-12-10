@@ -101,6 +101,9 @@
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/campaign/slider/broad-peak-mobile.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/notes/broad-peak-notes.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.mistandmemories.com/indus-oud.html</loc>
@@ -113,6 +116,9 @@
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/campaign/slider/indus-oud-mobile.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/notes/indus-oud-notes.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.mistandmemories.com/golden-peak.html</loc>
@@ -121,6 +127,9 @@
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/22.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/notes/golden-peak-notes.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -134,11 +143,17 @@
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/campaign/slider/hunza-mobile.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/notes/hunza-notes.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.mistandmemories.com/fairy-meadows.html</loc>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/18.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/notes/fairy-meadows-notes.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -152,6 +167,9 @@
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/campaign/slider/haramosh-mobile.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/notes/haramosh-notes.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.mistandmemories.com/k2.html</loc>
@@ -160,6 +178,9 @@
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/notes/k2-notes.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -170,6 +191,9 @@
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/17.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/notes/glacier-wave-notes.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.mistandmemories.com/shandur-sports.html</loc>
@@ -178,6 +202,9 @@
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/16.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/notes/shandur-sports-notes.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -188,11 +215,17 @@
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/11.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/notes/karakoram-notes.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.mistandmemories.com/deosai-night.html</loc>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/notes/deosai-night-notes.webp</image:loc>
     </image:image>
   </url>
   <url>

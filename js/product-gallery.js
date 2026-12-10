@@ -6,7 +6,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Start with the supplied full-bleed artwork where it exists, then show the product photos.
   const orderedImages = [...product.images].sort((a, b) => Number(b.includes('/slider/')) - Number(a.includes('/slider/')));
-  const views = orderedImages.map((src, index) => ({ src, label: `${product.name} perfume image ${index + 1}`, detail: false, original: src.includes('/products/') && !/\/[0-9]+\.4\./.test(src) }));
+  const views = orderedImages.map((src, index) => {
+    const notes = src.includes('/notes/') || src.includes('-notes.');
+    return { src, label: notes ? `${product.name} fragrance notes` : `${product.name} perfume image ${index + 1}`, detail: false, notes, original: src.includes('/products/') && !notes && !/\/[0-9]+\.4\./.test(src) };
+  });
   if (views.length === 1) views.push({ src: views[0].src, label: `${product.name} bottle close-up`, detail: true });
   let active = 0;
   let startX;
@@ -39,6 +42,8 @@ document.addEventListener('DOMContentLoaded', () => {
     photo.alt = view.label;
     frame.classList.toggle('is-detail', view.detail);
     frame.classList.toggle('is-original', view.original);
+    frame.classList.toggle('is-notes', Boolean(view.notes));
+    frame.style.setProperty('--note-image', `url("${view.src}")`);
     frame.classList.remove('is-zoomed');
     frame.style.transformOrigin = 'center';
     counter.textContent = `${active + 1} / ${views.length}${view.detail ? ' · Close-up' : ''}`;

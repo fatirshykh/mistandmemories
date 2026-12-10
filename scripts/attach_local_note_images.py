@@ -82,6 +82,10 @@ def main() -> None:
         raise ValueError("--notes must name each of the 11 original products exactly once")
 
     for number, slug in enumerate(slugs, 1):
+        packaged = f"assets/products/notes/{slug}-notes.webp"
+        if packaged in by_slug[slug]["images"] and (ROOT / packaged).is_file():
+            print(f"{by_slug[slug]['name']} already has its notes artwork")
+            continue
         relative = note_image(number).relative_to(ROOT).as_posix()
         if relative not in by_slug[slug]["images"]:
             by_slug[slug]["images"].append(relative)
