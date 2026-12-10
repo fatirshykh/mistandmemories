@@ -156,6 +156,9 @@
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/18.jpg</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/24.jpg</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/notes/fairy-meadows-notes.webp</image:loc>
     </image:image>
   </url>
@@ -228,6 +231,9 @@
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/12.jpg</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/23.jpg</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/notes/deosai-night-notes.webp</image:loc>
     </image:image>
   </url>
@@ -244,9 +250,6 @@
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/siachen/siachen-exploded.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/siachen/siachen-front.webp</image:loc>
     </image:image>
   </url>
 </urlset>

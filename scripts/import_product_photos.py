@@ -3,7 +3,7 @@
 Example:
   python scripts/import_product_photos.py --source "$HOME/Downloads/Mist-new-photos" \
       --notes golden-peak,hunza,indus-oud,haramosh,shandur-sports,karakoram,k2,glacier-wave,broad-peak,fairy-meadows,deosai-night \
-      --extras 23:fairy-meadows,24:deosai-night
+      --extras 23:deosai-night,24:fairy-meadows
 
 Check the supplied numbered photos before choosing the --notes mapping.
 """
@@ -99,13 +99,13 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", type=Path, default=Path.home() / "Downloads")
     parser.add_argument("--notes", required=True, help="11 product slugs corresponding to 1 through 11")
-    parser.add_argument("--extras", default="", help="Extra photo mappings, e.g. 23:fairy-meadows,24:deosai-night")
+    parser.add_argument("--extras", default="", help="Extra photo mappings, e.g. 23:deosai-night,24:fairy-meadows")
     args = parser.parse_args()
 
     products, prefix, suffix = parse_products()
     slug_to_product = {p["name"].lower().replace(" ", "-"): p for p in products}
     notes = [slug.strip().lower() for slug in args.notes.split(",")]
-    if len(notes) != 11 or set(notes) != set(slug_to_product):
+    if len(notes) != 11 or set(notes) != set(slug_to_product) - {"siachen"}:
         raise ValueError("--notes must list each of the 11 current product slugs exactly once")
     extras = {}
     for item in filter(None, (entry.strip() for entry in args.extras.split(","))):

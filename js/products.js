@@ -78,6 +78,7 @@ const products=[
     "description": "A graceful harmony of delicate floral accords and refreshing fruity sweetness, inspired by natural beauty.",
     "images": [
       "assets/products/collection-2026/18.jpg",
+      "assets/products/collection-2026/24.jpg",
       "assets/products/notes/fairy-meadows-notes.webp"
     ]
   },
@@ -174,6 +175,7 @@ const products=[
     "description": "An inviting fragrance blending golden amber with fruity sweetness for a warm and elegant character.",
     "images": [
       "assets/products/collection-2026/12.jpg",
+      "assets/products/collection-2026/23.jpg",
       "assets/products/notes/deosai-night-notes.webp"
     ]
   },
@@ -191,8 +193,7 @@ const products=[
       "assets/products/siachen/siachen-notes.webp",
       "assets/products/siachen/siachen-studio.webp",
       "assets/products/siachen/siachen-mountain.webp",
-      "assets/products/siachen/siachen-exploded.webp",
-      "assets/products/siachen/siachen-front.webp"
+      "assets/products/siachen/siachen-exploded.webp"
     ]
   }
 ];
