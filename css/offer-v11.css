@@ -2,11 +2,12 @@
   position: relative;
   display: flex;
   align-items: center;
-  min-height: clamp(420px, 38vw, 560px);
+  min-height: clamp(500px, 42vw, 620px);
   overflow: hidden;
-  background: #240e12;
+  background: #210d12;
   color: #fff5e8;
 }
+
 .bundle-art {
   position: absolute;
   inset: 0;
@@ -15,39 +16,57 @@
   object-fit: cover;
   object-position: center;
 }
+
 .bundle-offer::before {
   content: "";
   position: absolute;
   z-index: 1;
   inset: 0;
-  background: linear-gradient(90deg, #210d12ed 0%, #210d12c4 29%, transparent 72%);
+  background: linear-gradient(90deg, #210d12f5 0%, #210d12e8 25%, #210d129c 47%, transparent 75%);
 }
+
 .bundle-offer-inner {
   position: relative;
   z-index: 2;
   width: 100%;
-  padding-top: 55px;
-  padding-bottom: 55px;
+  padding-top: 72px;
+  padding-bottom: 72px;
 }
+
 .bundle-offer .eyebrow { color: #e5bd7c; }
+
 .bundle-offer h2 {
-  max-width: 590px;
-  margin: 12px 0 20px;
-  font: 500 clamp(48px, 5.4vw, 80px)/.99 'Cormorant Garamond', Georgia, serif;
+  max-width: 540px;
+  margin: 14px 0 24px;
+  font: 500 clamp(46px, 5vw, 72px)/1 'Cormorant Garamond', Georgia, serif;
 }
-.bundle-offer-inner > p:not(.eyebrow) {
+
+.bundle-offer-details {
   max-width: 440px;
-  margin: 0 0 30px;
-  color: #f6e8db;
-  font-size: clamp(15px, 1.3vw, 18px);
-  line-height: 1.65;
+  margin-bottom: 28px;
+  padding-left: 18px;
+  border-left: 2px solid #e5bd7c;
 }
+
+.bundle-offer-details p {
+  margin: 0 0 13px;
+  color: #f6e8db;
+  font-size: clamp(14px, 1.2vw, 17px);
+  line-height: 1.55;
+}
+
+.bundle-offer-details p:last-child { margin-bottom: 0; }
+.bundle-offer-details strong { color: #fff5e8; font-weight: 600; }
+.bundle-offer-details del { margin-left: 8px; opacity: .72; }
 .bundle-offer .btn-outline { border-color: #f6e8db; color: #fff5e8; }
+
 @media (max-width: 700px) {
-  .bundle-offer { display: block; min-height: 0; }
-  .bundle-art { position: relative; height: 265px; object-position: 77% center; }
-  .bundle-offer::before { display: none; }
-  .bundle-offer-inner { padding: 26px 22px 38px; }
-  .bundle-offer h2 { font-size: clamp(43px, 11vw, 58px); }
-  .bundle-offer-inner > p:not(.eyebrow) { font-size: 15px; margin-bottom: 24px; }
+  .bundle-offer { min-height: 650px; align-items: flex-end; }
+  .bundle-art { object-position: 74% top; }
+  .bundle-offer::before {
+    background: linear-gradient(180deg, #210d120a 0%, #210d123d 29%, #210d12ee 49%, #210d12 69%);
+  }
+  .bundle-offer-inner { padding: 300px 22px 42px; }
+  .bundle-offer h2 { max-width: 430px; font-size: clamp(43px, 11vw, 58px); }
+  .bundle-offer-details p { font-size: 14px; }
 }
