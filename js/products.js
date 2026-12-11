@@ -85,7 +85,8 @@ const products=[
       "assets/products/collection-2026/24.jpg",
       "assets/products/collection-2026/18.jpg",
       "assets/products/notes/fairy-meadows-notes.webp"
-    ]
+    ],
+    "cardImage": "assets/products/collection-2026/24.jpg"
   },
   {
     "id": 106,
@@ -188,7 +189,8 @@ const products=[
       "assets/products/collection-2026/23.jpg",
       "assets/products/collection-2026/12.jpg",
       "assets/products/notes/deosai-night-notes.webp"
-    ]
+    ],
+    "cardImage": "assets/products/collection-2026/23.jpg"
   },
   {
     "id": 112,
@@ -210,7 +212,8 @@ const products=[
       "assets/products/siachen/siachen-notes.webp",
       "assets/products/siachen/siachen-studio.webp",
       "assets/products/siachen/siachen-exploded.webp"
-    ]
+    ],
+    "cardImage": "assets/products/siachen/siachen-box-card.webp"
   }
 ];
 const BRAND={name:'Mist & Memories',whatsapp:'923396600268'};
