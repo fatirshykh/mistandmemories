@@ -64,6 +64,7 @@ def parse_products() -> tuple[list[dict], str, str]:
 def update_page(slug: str, product: dict) -> str:
     path = ROOT / f"{slug}.html"
     contents = path.read_text(encoding="utf-8")
+    gallery = product.get("galleryImages", product["images"])
     scripts = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.DOTALL)
     found = 0
 
@@ -75,7 +76,7 @@ def update_page(slug: str, product: dict) -> str:
         if data.get("name") != product["name"]:
             raise ValueError(f"Wrong structured product in {path}")
         found += 1
-        data["image"] = [BASE_URL + image for image in product["images"]]
+        data["image"] = [BASE_URL + image for image in gallery]
         return match.group(1) + json.dumps(data, ensure_ascii=False) + match.group(3)
 
     contents = scripts.sub(product_schema, contents)
@@ -87,7 +88,7 @@ def update_page(slug: str, product: dict) -> str:
         f'<button aria-label="Show image {index}" class="thumb{ " current" if index == 1 else "" }" '
         f'data-photo="{index - 1}"><img alt="{html.escape(product["name"], quote=True)} '
         f'photograph {index}" src="{html.escape(src, quote=True)}"/></button>'
-        for index, src in enumerate(product["images"], 1)
+        for index, src in enumerate(gallery, 1)
     ) + '</div>'
     contents, count = thumbs_pattern.subn(lambda _: thumbs, contents, count=1)
     if count != 1:
@@ -103,7 +104,7 @@ def main() -> None:
     args = parser.parse_args()
 
     products, prefix, suffix = parse_products()
-    slug_to_product = {p["name"].lower().replace(" ", "-"): p for p in products}
+    slug_to_product = {p.get("slug", p["name"].lower().replace(" ", "-")): p for p in products}
     notes = [slug.strip().lower() for slug in args.notes.split(",")]
     if len(notes) != 11 or set(notes) != set(slug_to_product) - {"siachen"}:
         raise ValueError("--notes must list each of the 11 current product slugs exactly once")
@@ -130,6 +131,10 @@ def main() -> None:
         relative = destination.relative_to(ROOT).as_posix()
         if relative not in slug_to_product[slug]["images"]:
             slug_to_product[slug]["images"].append(relative)
+        gallery = slug_to_product[slug].get("galleryImages")
+        if gallery is not None and relative not in gallery:
+            note_index = next((i for i, src in enumerate(gallery) if "/notes/" in src), len(gallery))
+            gallery.insert(note_index if destination.parent.name != "notes" else len(gallery), relative)
 
     changed_pages = {slug: update_page(slug, slug_to_product[slug]) for _, _, slug in files}
     for source, destination, _ in files:

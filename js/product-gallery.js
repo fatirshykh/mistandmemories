@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!gallery || !product) return;
 
   // Start with the supplied full-bleed artwork where it exists, then show the product photos.
-  const orderedImages = [...product.images].sort((a, b) => Number(b.includes('/slider/')) - Number(a.includes('/slider/')));
+  const orderedImages = [...(product.galleryImages || product.images)].sort((a, b) => Number(b.includes('/slider/')) - Number(a.includes('/slider/')));
   const views = orderedImages.map((src, index) => {
     const notes = src.includes('/notes/') || src.includes('-notes.');
     return { src, label: notes ? `${product.name} fragrance notes` : `${product.name} perfume image ${index + 1}`, detail: false, notes, original: src.includes('/products/') && !notes && !/\/[0-9]+\.4\./.test(src) };

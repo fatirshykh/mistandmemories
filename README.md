@@ -4,9 +4,9 @@ Static, responsive HTML/CSS/JavaScript perfume website. Open locally with VS Cod
 
 Pages: index.html (catalog, brand story, FAQ, WhatsApp contact form), individual fragrance pages (product galleries, fragrance profiles and ordering), cart.html (dedicated bag, delivery form, WhatsApp order).
 
-WhatsApp number is configured in js/products.js: 923006480048.
+WhatsApp number is configured in js/products.js: 923396600268.
 
-Confirm product descriptions, ingredients, prices and photography with the client before taking orders. Checkout adds a flat Rs. 200 delivery charge to a nonempty bag; delivery coverage and payment instructions are confirmed on WhatsApp.
+Confirm product descriptions, ingredients, prices and photography with the client before taking orders. Checkout adds Rs. 200 delivery for one bottle and free delivery for two or more bottles, including two of the same fragrance; delivery coverage and payment instructions are confirmed on WhatsApp.
 
 Cart persists in localStorage. Delivery form persists in sessionStorage for this browser tab only. No customer data is transmitted to a backend: pressing checkout opens a prefilled WhatsApp message; customer must press Send there. A static site cannot confirm payment, delivery or receipt of a WhatsApp message. Contact form similarly opens WhatsApp rather than claiming to send an email.
 

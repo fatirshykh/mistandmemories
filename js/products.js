@@ -80,6 +80,11 @@ const products=[
       "assets/products/collection-2026/18.jpg",
       "assets/products/collection-2026/24.jpg",
       "assets/products/notes/fairy-meadows-notes.webp"
+    ],
+    "galleryImages": [
+      "assets/products/collection-2026/24.jpg",
+      "assets/products/collection-2026/18.jpg",
+      "assets/products/notes/fairy-meadows-notes.webp"
     ]
   },
   {
@@ -101,7 +106,7 @@ const products=[
   },
   {
     "id": 107,
-    "name": "K2",
+    "name": "K2 Marine",
     "category": "Fresh",
     "prices": {
       "50ml": 2880
@@ -113,7 +118,8 @@ const products=[
       "assets/products/collection-2026/7.jpg",
       "assets/products/collection-2026/13.jpg",
       "assets/products/notes/k2-notes.webp"
-    ]
+    ],
+    "slug": "k2"
   },
   {
     "id": 108,
@@ -177,6 +183,11 @@ const products=[
       "assets/products/collection-2026/12.jpg",
       "assets/products/collection-2026/23.jpg",
       "assets/products/notes/deosai-night-notes.webp"
+    ],
+    "galleryImages": [
+      "assets/products/collection-2026/23.jpg",
+      "assets/products/collection-2026/12.jpg",
+      "assets/products/notes/deosai-night-notes.webp"
     ]
   },
   {
@@ -192,14 +203,21 @@ const products=[
     "images": [
       "assets/products/siachen/siachen-notes.webp",
       "assets/products/siachen/siachen-studio.webp",
-      "assets/products/siachen/siachen-mountain.webp",
+      "assets/products/siachen/siachen-exploded.webp"
+    ],
+    "galleryImages": [
+      "assets/products/siachen/siachen-box-card.webp",
+      "assets/products/siachen/siachen-notes.webp",
+      "assets/products/siachen/siachen-studio.webp",
       "assets/products/siachen/siachen-exploded.webp"
     ]
   }
 ];
-const BRAND={name:'Mist & Memories',whatsapp:'923006480048'};
+const BRAND={name:'Mist & Memories',whatsapp:'923396600268'};
 const money=n=>`Rs. ${n.toLocaleString('en-PK')}`;
 const productById=id=>products.find(p=>p.id===Number(id));
 const waLink=message=>`https://wa.me/${BRAND.whatsapp}?text=${encodeURIComponent(message)}`;
 
 const salePrice=p=>`<del style="color:#777;font-size:.85em">${money(p.originalPrice)}</del> <strong>${money(p.prices['50ml'])}</strong> <small style="color:#a23b28">20% OFF</small>`;
+
+const productSlug=p=>p.slug||p.name.toLowerCase().replace(/ /g,'-');
