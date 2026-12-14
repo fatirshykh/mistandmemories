@@ -54,40 +54,40 @@
       <image:loc>https://www.mistandmemories.com/assets/campaign/spicy.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/4.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/haramosh-set.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/9.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/broad-peak-set.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/6.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/karakoram-set.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/23.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/deosai-night-set.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/7.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/k2-set.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/5.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/shandur-sports-set.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/3.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/indus-oud-set.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/1.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/golden-peak-set.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/2.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/hunza-set.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/24.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/fairy-meadows-set.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/8.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/glacier-wave-set.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/siachen/siachen-box-card.webp</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/siachen-set.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/campaign/two-perfumes-offer.webp</image:loc>
@@ -99,7 +99,7 @@
   <url>
     <loc>https://www.mistandmemories.com/broad-peak.html</loc>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/9.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/broad-peak-set.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/19.jpg</image:loc>
@@ -114,7 +114,7 @@
   <url>
     <loc>https://www.mistandmemories.com/indus-oud.html</loc>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/3.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/indus-oud-set.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/14.jpg</image:loc>
@@ -129,7 +129,7 @@
   <url>
     <loc>https://www.mistandmemories.com/golden-peak.html</loc>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/1.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/golden-peak-set.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/22.jpg</image:loc>
@@ -141,7 +141,7 @@
   <url>
     <loc>https://www.mistandmemories.com/hunza.html</loc>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/2.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/hunza-set.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/20.jpg</image:loc>
@@ -156,7 +156,7 @@
   <url>
     <loc>https://www.mistandmemories.com/fairy-meadows.html</loc>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/24.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/fairy-meadows-set.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/18.jpg</image:loc>
@@ -168,7 +168,7 @@
   <url>
     <loc>https://www.mistandmemories.com/haramosh.html</loc>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/4.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/haramosh-set.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/21.jpg</image:loc>
@@ -183,7 +183,7 @@
   <url>
     <loc>https://www.mistandmemories.com/k2.html</loc>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/7.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/k2-set.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/13.jpg</image:loc>
@@ -195,7 +195,7 @@
   <url>
     <loc>https://www.mistandmemories.com/glacier-wave.html</loc>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/8.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/glacier-wave-set.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/17.jpg</image:loc>
@@ -207,7 +207,7 @@
   <url>
     <loc>https://www.mistandmemories.com/shandur-sports.html</loc>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/5.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/shandur-sports-set.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/16.jpg</image:loc>
@@ -219,7 +219,7 @@
   <url>
     <loc>https://www.mistandmemories.com/karakoram.html</loc>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/6.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/karakoram-set.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/11.jpg</image:loc>
@@ -231,7 +231,7 @@
   <url>
     <loc>https://www.mistandmemories.com/deosai-night.html</loc>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/23.jpg</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/deosai-night-set.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/collection-2026/12.jpg</image:loc>
@@ -243,7 +243,7 @@
   <url>
     <loc>https://www.mistandmemories.com/siachen.html</loc>
     <image:image>
-      <image:loc>https://www.mistandmemories.com/assets/products/siachen/siachen-box-card.webp</image:loc>
+      <image:loc>https://www.mistandmemories.com/assets/products/packaging/siachen-set.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/siachen/siachen-notes.webp</image:loc>
@@ -253,6 +253,18 @@
     </image:image>
     <image:image>
       <image:loc>https://www.mistandmemories.com/assets/products/siachen/siachen-exploded.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mistandmemories.com/returns.html</loc>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/logo/mist-memories-transparent.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mistandmemories.com/privacy.html</loc>
+    <image:image>
+      <image:loc>https://www.mistandmemories.com/assets/logo/mist-memories-transparent.png</image:loc>
     </image:image>
   </url>
 </urlset>

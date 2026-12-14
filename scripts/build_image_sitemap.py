@@ -79,7 +79,7 @@ def main() -> None:
 
         # Product galleries have related-product thumbnails; associate only the
         # product's own photos with its landing page.
-        candidates = parser.images if relative == "index.html" else parser.product_images
+        candidates = parser.images if relative in ("index.html", "returns.html", "privacy.html") else parser.product_images
         images = list(dict.fromkeys(image_url(candidate) for candidate in candidates))
         if not images:
             raise ValueError(f"No images found for {page_url}")

@@ -1,0 +1,65 @@
+.product-photo img[src*="/packaging/"],
+#productGrid .product-photo img[src*="/packaging/"] {
+  object-fit: cover;
+  object-position: center 66%;
+  mix-blend-mode: normal;
+  background: #fff;
+}
+
+.main-photo img[src*="/packaging/"] {
+  object-fit: cover;
+  object-position: center 65%;
+  background: #fff;
+}
+
+.reviews-section {
+  padding: clamp(70px, 8vw, 120px) 0;
+  background: #23392f;
+  color: #f7f2e9;
+}
+.reviews-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(30px, 6vw, 100px); align-items: center; }
+.reviews-intro h2 { font-size: clamp(2.5rem, 5vw, 5rem); line-height: 1.05; margin: 18px 0 24px; max-width: 580px; }
+.reviews-intro > p:not(.eyebrow) { max-width: 480px; line-height: 1.75; color: #e0d9ca; }
+.review-mark { display: block; margin-top: 20px; font: 160px/0.75 Georgia, serif; color: #bda676; }
+.review-form { background: #f4eee3; color: #23392f; border-radius: 12px; padding: clamp(24px, 4vw, 48px); display: grid; gap: 18px; box-shadow: 0 24px 70px #0a171330; }
+.review-form h3 { font-size: clamp(1.8rem, 3vw, 2.6rem); margin: -8px 0 4px; }
+.review-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.review-form label { display: grid; gap: 7px; font-size: .85rem; letter-spacing: .03em; }
+.review-form input:not([type="checkbox"]), .review-form select, .review-form textarea { width: 100%; box-sizing: border-box; border: 1px solid #cfc5b3; border-radius: 3px; color: #263a31; background: #fffdf8; padding: 12px 13px; font: inherit; }
+.review-form textarea { resize: vertical; min-height: 105px; }
+.review-form .review-consent { display: flex; gap: 10px; align-items: flex-start; line-height: 1.5; }
+.review-consent input { width: 18px; height: 18px; margin: 2px 0 0; flex: none; accent-color: #23392f; }
+.review-form .form-note { color: #5d655c; font-size: .85rem; line-height: 1.5; margin: 0; }
+.review-form .btn { justify-self: start; cursor: pointer; }
+
+.policy-preview { padding-top: clamp(70px, 8vw, 110px); padding-bottom: clamp(70px, 8vw, 110px); display: grid; gap: 18px; grid-template-columns: 1fr 1fr; }
+.policy-preview-heading { grid-column: 1 / -1; margin-bottom: 14px; }
+.policy-preview-heading h2 { font-size: clamp(2.2rem, 4vw, 4rem); margin: 10px 0; }
+.policy-preview > a { position: relative; display: grid; gap: 16px; padding: clamp(25px, 4vw, 50px); background: #ede5d8; color: #24382f; border: 1px solid #d5c6ad; text-decoration: none; min-height: 165px; transition: transform .2s, background .2s; }
+.policy-preview > a:hover { transform: translateY(-3px); background: #e5d9c7; }
+.policy-preview > a span { font-size: .72rem; letter-spacing: .18em; }
+.policy-preview > a strong { font: 2rem/1.15 Georgia, serif; }
+.policy-preview > a small { font-size: .9rem; }
+.policy-preview > a b { position: absolute; right: 25px; top: 22px; font-size: 1.5rem; }
+
+.policy-page { padding-top: clamp(55px, 8vw, 110px); padding-bottom: clamp(70px, 8vw, 125px); }
+.policy-page .policy-intro { max-width: 760px; margin-bottom: 50px; }
+.policy-page h1 { font: clamp(2.8rem, 6vw, 5rem)/1.06 Georgia, serif; margin: 12px 0 18px; }
+.policy-page .policy-intro p { line-height: 1.75; }
+.policy-body { display: grid; grid-template-columns: minmax(0, 180px) minmax(0, 760px); gap: clamp(25px, 5vw, 70px); }
+.policy-body aside { font-size: .8rem; text-transform: uppercase; letter-spacing: .15em; color: #856e43; }
+.policy-body article h2 { font: 1.9rem Georgia, serif; margin: 0 0 14px; }
+.policy-body article h2:not(:first-child) { margin-top: 40px; }
+.policy-body article p, .policy-body article li { line-height: 1.8; }
+.policy-body article ul { padding-left: 1.3em; }
+.policy-body a { color: #17533e; text-underline-offset: 3px; }
+.policy-contact { background: #eee5d6; padding: 24px 30px; margin-top: 40px; }
+
+@media (max-width: 760px) {
+  .reviews-layout, .policy-preview, .policy-body { grid-template-columns: 1fr; }
+  .reviews-section { padding: 65px 0; }
+  .review-mark { display: none; }
+  .review-fields { grid-template-columns: 1fr; }
+  .policy-preview-heading { grid-column: auto; }
+  .policy-body { gap: 14px; }
+}

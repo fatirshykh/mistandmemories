@@ -14,7 +14,14 @@ const products=[
       "assets/products/collection-2026/19.jpg",
       "assets/campaign/slider/broad-peak-mobile.jpg",
       "assets/products/notes/broad-peak-notes.webp"
-    ]
+    ],
+    "galleryImages": [
+      "assets/products/packaging/broad-peak-set.webp",
+      "assets/products/collection-2026/19.jpg",
+      "assets/campaign/slider/broad-peak-mobile.jpg",
+      "assets/products/notes/broad-peak-notes.webp"
+    ],
+    "cardImage": "assets/products/packaging/broad-peak-set.webp"
   },
   {
     "id": 102,
@@ -31,7 +38,14 @@ const products=[
       "assets/products/collection-2026/14.jpg",
       "assets/campaign/slider/indus-oud-mobile.jpg",
       "assets/products/notes/indus-oud-notes.webp"
-    ]
+    ],
+    "galleryImages": [
+      "assets/products/packaging/indus-oud-set.webp",
+      "assets/products/collection-2026/14.jpg",
+      "assets/campaign/slider/indus-oud-mobile.jpg",
+      "assets/products/notes/indus-oud-notes.webp"
+    ],
+    "cardImage": "assets/products/packaging/indus-oud-set.webp"
   },
   {
     "id": 103,
@@ -47,7 +61,13 @@ const products=[
       "assets/products/collection-2026/1.jpg",
       "assets/products/collection-2026/22.jpg",
       "assets/products/notes/golden-peak-notes.webp"
-    ]
+    ],
+    "galleryImages": [
+      "assets/products/packaging/golden-peak-set.webp",
+      "assets/products/collection-2026/22.jpg",
+      "assets/products/notes/golden-peak-notes.webp"
+    ],
+    "cardImage": "assets/products/packaging/golden-peak-set.webp"
   },
   {
     "id": 104,
@@ -64,7 +84,14 @@ const products=[
       "assets/products/collection-2026/20.jpg",
       "assets/campaign/slider/hunza-mobile.jpg",
       "assets/products/notes/hunza-notes.webp"
-    ]
+    ],
+    "galleryImages": [
+      "assets/products/packaging/hunza-set.webp",
+      "assets/products/collection-2026/20.jpg",
+      "assets/campaign/slider/hunza-mobile.jpg",
+      "assets/products/notes/hunza-notes.webp"
+    ],
+    "cardImage": "assets/products/packaging/hunza-set.webp"
   },
   {
     "id": 105,
@@ -82,11 +109,11 @@ const products=[
       "assets/products/notes/fairy-meadows-notes.webp"
     ],
     "galleryImages": [
-      "assets/products/collection-2026/24.jpg",
+      "assets/products/packaging/fairy-meadows-set.webp",
       "assets/products/collection-2026/18.jpg",
       "assets/products/notes/fairy-meadows-notes.webp"
     ],
-    "cardImage": "assets/products/collection-2026/24.jpg"
+    "cardImage": "assets/products/packaging/fairy-meadows-set.webp"
   },
   {
     "id": 106,
@@ -103,7 +130,14 @@ const products=[
       "assets/products/collection-2026/21.jpg",
       "assets/campaign/slider/haramosh-mobile.jpg",
       "assets/products/notes/haramosh-notes.webp"
-    ]
+    ],
+    "galleryImages": [
+      "assets/products/packaging/haramosh-set.webp",
+      "assets/products/collection-2026/21.jpg",
+      "assets/campaign/slider/haramosh-mobile.jpg",
+      "assets/products/notes/haramosh-notes.webp"
+    ],
+    "cardImage": "assets/products/packaging/haramosh-set.webp"
   },
   {
     "id": 107,
@@ -120,7 +154,13 @@ const products=[
       "assets/products/collection-2026/13.jpg",
       "assets/products/notes/k2-notes.webp"
     ],
-    "slug": "k2"
+    "slug": "k2",
+    "galleryImages": [
+      "assets/products/packaging/k2-set.webp",
+      "assets/products/collection-2026/13.jpg",
+      "assets/products/notes/k2-notes.webp"
+    ],
+    "cardImage": "assets/products/packaging/k2-set.webp"
   },
   {
     "id": 108,
@@ -136,7 +176,13 @@ const products=[
       "assets/products/collection-2026/8.jpg",
       "assets/products/collection-2026/17.jpg",
       "assets/products/notes/glacier-wave-notes.webp"
-    ]
+    ],
+    "galleryImages": [
+      "assets/products/packaging/glacier-wave-set.webp",
+      "assets/products/collection-2026/17.jpg",
+      "assets/products/notes/glacier-wave-notes.webp"
+    ],
+    "cardImage": "assets/products/packaging/glacier-wave-set.webp"
   },
   {
     "id": 109,
@@ -152,7 +198,13 @@ const products=[
       "assets/products/collection-2026/5.jpg",
       "assets/products/collection-2026/16.jpg",
       "assets/products/notes/shandur-sports-notes.webp"
-    ]
+    ],
+    "galleryImages": [
+      "assets/products/packaging/shandur-sports-set.webp",
+      "assets/products/collection-2026/16.jpg",
+      "assets/products/notes/shandur-sports-notes.webp"
+    ],
+    "cardImage": "assets/products/packaging/shandur-sports-set.webp"
   },
   {
     "id": 110,
@@ -168,7 +220,13 @@ const products=[
       "assets/products/collection-2026/6.jpg",
       "assets/products/collection-2026/11.jpg",
       "assets/products/notes/karakoram-notes.webp"
-    ]
+    ],
+    "galleryImages": [
+      "assets/products/packaging/karakoram-set.webp",
+      "assets/products/collection-2026/11.jpg",
+      "assets/products/notes/karakoram-notes.webp"
+    ],
+    "cardImage": "assets/products/packaging/karakoram-set.webp"
   },
   {
     "id": 111,
@@ -186,11 +244,11 @@ const products=[
       "assets/products/notes/deosai-night-notes.webp"
     ],
     "galleryImages": [
-      "assets/products/collection-2026/23.jpg",
+      "assets/products/packaging/deosai-night-set.webp",
       "assets/products/collection-2026/12.jpg",
       "assets/products/notes/deosai-night-notes.webp"
     ],
-    "cardImage": "assets/products/collection-2026/23.jpg"
+    "cardImage": "assets/products/packaging/deosai-night-set.webp"
   },
   {
     "id": 112,
@@ -208,12 +266,12 @@ const products=[
       "assets/products/siachen/siachen-exploded.webp"
     ],
     "galleryImages": [
-      "assets/products/siachen/siachen-box-card.webp",
+      "assets/products/packaging/siachen-set.webp",
       "assets/products/siachen/siachen-notes.webp",
       "assets/products/siachen/siachen-studio.webp",
       "assets/products/siachen/siachen-exploded.webp"
     ],
-    "cardImage": "assets/products/siachen/siachen-box-card.webp"
+    "cardImage": "assets/products/packaging/siachen-set.webp"
   }
 ];
 const BRAND={name:'Mist & Memories',whatsapp:'923396600268'};

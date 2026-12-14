@@ -4,11 +4,11 @@ document.addEventListener('DOMContentLoaded', () => {
   const product = root && productById(root.dataset.productId || new URLSearchParams(location.search).get('id'));
   if (!gallery || !product) return;
 
-  // Start with the supplied full-bleed artwork where it exists, then show the product photos.
-  const orderedImages = [...(product.galleryImages || product.images)].sort((a, b) => Number(b.includes('/slider/')) - Number(a.includes('/slider/')));
+  // Preserve the product's chosen lead image and the remaining gallery order.
+  const orderedImages = product.galleryImages || product.images;
   const views = orderedImages.map((src, index) => {
     const notes = src.includes('/notes/') || src.includes('-notes.');
-    return { src, label: notes ? `${product.name} fragrance notes` : `${product.name} perfume image ${index + 1}`, detail: false, notes, original: src.includes('/products/') && !notes && !/\/[0-9]+\.4\./.test(src) };
+    return { src, label: notes ? `${product.name} fragrance notes` : `${product.name} perfume image ${index + 1}`, detail: false, notes, original: src.includes('/products/') && !src.includes('/packaging/') && !notes && !/\/[0-9]+\.4\./.test(src) };
   });
   if (views.length === 1) views.push({ src: views[0].src, label: `${product.name} bottle close-up`, detail: true });
   let active = 0;
