@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Review approvals | Mist &amp; Memories</title>
+  <link rel="icon" href="assets/logo/spray.png">
+  <link rel="stylesheet" href="css/review-admin.css">
+  <script defer src="js/review-admin.js"></script>
+</head>
+<body>
+  <header><a href="index.html">Mist <em>and</em> Memories</a><span>Review approvals</span></header>
+  <main>
+    <div class="intro"><p class="eyebrow">PRIVATE STORE TOOLS</p><h1>Customer reviews</h1>
+      <p>Check new reviews before they appear on the website. The approval key is never saved in this browser.</p></div>
+    <form id="adminLogin" class="login">
+      <label for="adminKey">Approval key</label>
+      <div><input id="adminKey" type="password" required autocomplete="off" spellcheck="false" placeholder="Paste your approval key">
+      <button type="submit">Open reviews</button></div>
+    </form>
+    <p id="adminStatus" role="status" aria-live="polite"></p>
+    <div id="adminDashboard" hidden>
+      <div class="dashboard-top"><button id="adminRefresh" type="button">Refresh</button><button id="adminLock" type="button">Lock</button></div>
+      <section aria-labelledby="pendingHeading"><h2 id="pendingHeading">Waiting for approval <span id="pendingCount"></span></h2><div id="pendingReviews" class="cards"></div></section>
+      <section aria-labelledby="publishedHeading"><h2 id="publishedHeading">On the website <span id="publishedCount"></span></h2><div id="publishedReviews" class="cards"></div></section>
+    </div>
+  </main>
+</body>
+</html>

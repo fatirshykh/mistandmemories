@@ -45,13 +45,13 @@ document.addEventListener('DOMContentLoaded', async () => {
     const payload = { name: data.get('name'), product: data.get('product'), rating: data.get('rating'),
       review: data.get('review'), publish: data.get('publish') === 'yes', website: data.get('website') };
     button.disabled = true;
-    showStatus('Posting your review…');
+    showStatus('Sending your review…');
     try {
       const response = await fetch('/api/reviews', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
       const result = await response.json();
       if (!response.ok || !result.ok) throw new Error(result.error || 'Could not save your review.');
       form.reset();
-      showStatus('Your review is now on the website. Thank you.');
+      showStatus('Thank you. Your review has been sent for approval.');
       if (!await load()) return;
     } catch (error) { showStatus(error.message || 'Could not save your review.'); }
     button.disabled = false;

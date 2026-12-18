@@ -13,7 +13,7 @@ const ready = () => Boolean(process.env.BLOB_STORE_ID || process.env.BLOB_READ_W
 export async function GET() {
   if (!ready()) return reply({ ready: false, reviews: [], error: 'Review storage is not connected yet.' }, 503);
   try {
-    const { blobs } = await list({ prefix: 'reviews/', limit: 100 });
+    const { blobs } = await list({ prefix: 'reviews/', limit: 1000 });
     const recent = blobs.sort((a, b) => b.pathname.localeCompare(a.pathname)).slice(0, 20);
     const reviews = (await Promise.all(recent.map(async ({ pathname }) => {
       try {
@@ -57,10 +57,10 @@ export async function POST(request) {
   const createdAt = new Date().toISOString();
   const record = { id: randomUUID(), name, product, rating, review, createdAt };
   try {
-    await put(`reviews/${createdAt}-${record.id}.json`, JSON.stringify(record), {
+    await put(`pending-reviews/${createdAt}-${record.id}.json`, JSON.stringify(record), {
       access: 'private', contentType: 'application/json', cacheControlMaxAge: 60,
     });
-    return reply({ ok: true, review: record }, 201);
+    return reply({ ok: true, pending: true }, 202);
   } catch {
     return reply({ error: 'Your review could not be saved. Please try again.' }, 503);
   }
