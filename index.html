@@ -645,7 +645,13 @@
             <h2 id="reviews-heading">Your words make the memory.</h2>
             <p>Wearing one of our fragrances? Share your experience and see what other customers are saying.</p>
             <span class="review-mark" aria-hidden="true">“</span>
-            <div id="reviewList" class="review-list" aria-live="polite"><p>Loading customer reviews…</p></div>
+            <div id="reviewList" class="review-list"><p>Loading customer reviews…</p></div>
+            <div id="reviewControls" class="review-controls" hidden>
+              <button type="button" id="reviewPrevious" aria-label="Previous review">←</button>
+              <span id="reviewPosition" aria-label="Review position"></span>
+              <button type="button" id="reviewNext" aria-label="Next review">→</button>
+              <button type="button" id="reviewPause" aria-label="Pause review rotation" aria-pressed="false">Pause</button>
+            </div>
           </div>
           <form class="review-form" id="reviewForm">
             <p class="eyebrow">SHARE YOUR EXPERIENCE</p>

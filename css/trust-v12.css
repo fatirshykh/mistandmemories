@@ -51,10 +51,18 @@
 .review-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .review-list { display: grid; gap: 13px; max-width: 570px; margin-top: 30px; }
 .review-list > p { color: #e0d9ca; }
-.customer-review { padding: 18px 22px; border: 1px solid #a9b5a850; border-radius: 8px; background: #fffdf810; }
+.customer-review { padding: 18px 22px; min-height: 180px; border: 1px solid #a9b5a850; border-radius: 8px; background: #fffdf810; animation: review-enter .35s ease both; }
 .customer-review .review-stars { color: #d8bf87; letter-spacing: .12em; font-size: 1.1rem; }
 .customer-review p { margin: 8px 0 12px; line-height: 1.55; overflow-wrap: anywhere; }
 .customer-review small { color: #e0d9ca; }
+.review-controls { display: flex; align-items: center; gap: 12px; margin-top: 17px; font: .85rem Arial, sans-serif; }
+.review-controls[hidden] { display: none; }
+.review-controls button { display: inline-flex; align-items: center; justify-content: center; min-width: 36px; min-height: 36px; padding: 6px 10px; border: 1px solid #bda676; border-radius: 50%; background: transparent; color: #f7f2e9; font: inherit; cursor: pointer; }
+.review-controls button:hover, .review-controls button:focus-visible { background: #bda676; color: #23392f; }
+.review-controls #reviewPause { border-radius: 20px; padding: 6px 16px; margin-left: 8px; }
+.review-controls span { min-width: 48px; text-align: center; }
+@keyframes review-enter { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .customer-review { animation: none; } }
 
 .policy-preview { padding-top: clamp(70px, 8vw, 110px); padding-bottom: clamp(70px, 8vw, 110px); display: grid; gap: 18px; grid-template-columns: 1fr 1fr; }
 .policy-preview-heading { grid-column: 1 / -1; margin-bottom: 14px; }
