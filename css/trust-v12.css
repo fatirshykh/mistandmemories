@@ -12,6 +12,21 @@
   background: #fff;
 }
 
+.brand-vision {
+  padding: clamp(24px, 5vw, 72px) 20px;
+  background: radial-gradient(circle at 50% 35%, #244736 0, #0f3024 65%, #0b231b 100%);
+}
+.brand-vision .vision-art {
+  display: block;
+  width: min(100%, 680px);
+  height: auto;
+  max-height: none;
+  margin: auto;
+  object-fit: contain;
+  box-shadow: 0 25px 65px #061b15a6;
+}
+.vision-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+
 .reviews-section {
   padding: clamp(70px, 8vw, 120px) 0;
   background: #23392f;
@@ -31,6 +46,15 @@
 .review-consent input { width: 18px; height: 18px; margin: 2px 0 0; flex: none; accent-color: #23392f; }
 .review-form .form-note { color: #5d655c; font-size: .85rem; line-height: 1.5; margin: 0; }
 .review-form .btn { justify-self: start; cursor: pointer; }
+.review-form .btn:disabled { opacity: .55; cursor: not-allowed; }
+.review-form .form-status { margin: 0; font-size: .9rem; line-height: 1.5; }
+.review-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.review-list { display: grid; gap: 13px; max-width: 570px; margin-top: 30px; }
+.review-list > p { color: #e0d9ca; }
+.customer-review { padding: 18px 22px; border: 1px solid #a9b5a850; border-radius: 8px; background: #fffdf810; }
+.customer-review .review-stars { color: #d8bf87; letter-spacing: .12em; font-size: 1.1rem; }
+.customer-review p { margin: 8px 0 12px; line-height: 1.55; overflow-wrap: anywhere; }
+.customer-review small { color: #e0d9ca; }
 
 .policy-preview { padding-top: clamp(70px, 8vw, 110px); padding-bottom: clamp(70px, 8vw, 110px); display: grid; gap: 18px; grid-template-columns: 1fr 1fr; }
 .policy-preview-heading { grid-column: 1 / -1; margin-bottom: 14px; }

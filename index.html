@@ -39,6 +39,7 @@
     <script defer src="js/products.js"></script>
     <script defer src="js/cart.js"></script>
     <script defer src="js/main.js"></script>
+    <script defer src="js/reviews.js"></script>
     <script defer src="js/hero-slider.js"></script>
     <link rel="stylesheet" href="css/navbar-v7.css" />
     <link rel="stylesheet" href="css/northern-v9.css" />
@@ -565,23 +566,8 @@
         </div>
       </section>
       <section class="brand-vision" id="vision" aria-labelledby="vision-heading">
-        <img
-          class="vision-art"
-          src="assets/editorial/vision.jpg"
-          width="1638"
-          height="2048"
-          loading="lazy"
-          alt="Warm, soft-focus Mist and Memories vision artwork"
-        />
-        <div class="container vision-copy">
-          <p class="eyebrow">MIST &amp; MEMORIES</p>
-          <h2 id="vision-heading">Our Vision</h2>
-          <p>
-            Our aspiration is to become a symbol of refined simplicity, natural
-            beauty, and timeless elegance.
-          </p>
-          <p class="vision-line">Where Nature Becomes an Emotion.</p>
-        </div>
+        <h2 id="vision-heading" class="vision-sr-only">Our vision: the soul of Pakistan in every drop</h2>
+        <img class="vision-art" src="assets/editorial/vision-north.webp" width="864" height="1152" loading="lazy" alt="Mist and Memories vision: fragrances inspired by the mountains and natural beauty of Pakistan" />
       </section>
       <section class="container section" id="art">
         <div class="editorial-split">
@@ -657,14 +643,15 @@
           <div class="reviews-intro">
             <p class="eyebrow">THE STORIES BEHIND THE SCENT</p>
             <h2 id="reviews-heading">Your words make the memory.</h2>
-            <p>Wearing one of our fragrances? Tell us what you chose and how it felt. We read every message, and we only publish a review with your permission.</p>
+            <p>Wearing one of our fragrances? Share your experience and see what other customers are saying.</p>
             <span class="review-mark" aria-hidden="true">“</span>
+            <div id="reviewList" class="review-list" aria-live="polite"><p>Loading customer reviews…</p></div>
           </div>
           <form class="review-form" id="reviewForm">
             <p class="eyebrow">SHARE YOUR EXPERIENCE</p>
             <h3>Review a fragrance</h3>
             <div class="review-fields">
-              <label>Your first name<input name="name" autocomplete="given-name" required maxlength="60" placeholder="First name" /></label>
+              <label>Your first name<input name="name" autocomplete="given-name" required minlength="2" maxlength="40" placeholder="First name" /></label>
               <label>Fragrance<select name="product" required>
                 <option value="">Choose a fragrance</option>
                 <option>Haramosh</option><option>Broad Peak</option><option>Karakoram</option>
@@ -674,10 +661,12 @@
               </select></label>
             </div>
             <label>Rating<select name="rating" required><option value="">Choose a rating</option><option value="5">5 / 5</option><option value="4">4 / 5</option><option value="3">3 / 5</option><option value="2">2 / 5</option><option value="1">1 / 5</option></select></label>
-            <label>Your review<textarea name="review" required maxlength="700" rows="4" placeholder="Tell us about your experience..."></textarea></label>
-            <label class="review-consent"><input type="checkbox" name="publish" value="yes" /> You may publish my review with my first name after confirming it with me.</label>
-            <p class="form-note">Continue to WhatsApp to send your review. Nothing is sent until you press Send there.</p>
-            <button class="btn btn-dark" type="submit">Continue on WhatsApp ↗</button>
+            <label>Your review<textarea name="review" required minlength="20" maxlength="700" rows="4" placeholder="Tell us about your experience..."></textarea></label>
+            <label class="review-consent"><input type="checkbox" name="publish" value="yes" required /> I agree to show my first name and review on this website.</label>
+            <label class="review-trap" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
+            <p class="form-note">Your review appears here after you submit it. Please avoid sharing private details.</p>
+            <p class="form-status" id="reviewStatus" role="status" aria-live="polite"></p>
+            <button class="btn btn-dark" type="submit">Post review</button>
           </form>
         </div>
       </section>
